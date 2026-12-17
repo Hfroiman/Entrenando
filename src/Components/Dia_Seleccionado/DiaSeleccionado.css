@@ -1,0 +1,128 @@
+.seleccionado-body {
+    width: 100%;
+    min-height: 100vh;
+    box-sizing: border-box;
+    padding: 30px;
+    background: #0d1725;
+    color: #f4f7fc;
+    font-family: Arial, sans-serif;
+}
+
+/* TITULO */
+
+.seleccionado-body h1 {
+    font-size: 30px;
+    font-weight: 700;
+    text-transform: capitalize;
+    margin-bottom: 25px;
+}
+
+/* DIA SELECCIONADO */
+
+.seleccionado-dia {
+    margin-bottom: 20px;
+}
+
+/* SEMANAS */
+
+.seleccionado-semanas {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 5px;
+
+    padding: 7px;
+    margin-bottom: 22px;
+
+    background: #172437;
+    border-radius: 14px;
+}
+
+.seleccionado-semanas button {
+    flex: 1;
+    padding: 15px 10px;
+
+    background: transparent;
+    border: none;
+    border-radius: 10px;
+
+    color: #aab9cf;
+    font-size: 17px;
+    font-weight: 600;
+
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.seleccionado-semanas button:first-child {
+    background: #203e65;
+    color: #2995ff;
+    border-bottom: 3px solid #2995ff;
+}
+
+.seleccionado-semanas button:hover {
+    background: #203e65;
+    color: #2995ff;
+}
+
+/* RUTINAS */
+
+.seleccionado-rutinas {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+/* BOTON REGISTRAR */
+
+.seleccionado-btn {
+    margin-top: 20px;
+}
+
+.seleccionado-btn button {
+    width: 100%;
+    padding: 17px;
+
+    background: linear-gradient(90deg, #2589f5, #159cff);
+    border: none;
+    border-radius: 15px;
+
+    color: white;
+    font-size: 19px;
+    font-weight: 700;
+
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.seleccionado-btn button:hover {
+    background: #0878e8;
+    transform: translateY(-2px);
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 600px) {
+
+    .seleccionado-body {
+        padding: 18px 12px;
+    }
+
+    .seleccionado-body h1 {
+        font-size: 23px;
+    }
+
+    .seleccionado-semanas {
+        gap: 2px;
+    }
+
+    .seleccionado-semanas button {
+        padding: 12px 3px;
+        font-size: 12px;
+    }
+
+    .seleccionado-btn button {
+        font-size: 15px;
+        padding: 15px;
+    }
+}

@@ -1,0 +1,76 @@
+.seleccionado-dia > div {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+
+    min-height: 130px;
+    padding: 20px 30px;
+
+    background: linear-gradient(110deg, #153d70, #102b4e);
+    border-radius: 18px;
+    border: 1px solid #214d80;
+}
+
+/* DIA NUMERO */
+
+.seleccionado-dia label {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    min-width: 90px;
+    min-height: 90px;
+
+    border: 2px solid #2995ff;
+    border-radius: 15px;
+
+    color: white;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+/* INFORMACION */
+
+.seleccionado-dia section {
+    padding-left: 25px;
+    border-left: 2px solid #42658b;
+}
+
+.seleccionado-dia h2 {
+    margin: 0 0 10px;
+    font-size: 28px;
+    color: white;
+}
+
+.seleccionado-dia p {
+    margin: 0;
+    font-size: 17px;
+    color: #a9c1df;
+}
+
+@media (max-width: 600px) {
+
+    .seleccionado-dia > div {
+        gap: 12px;
+        padding: 15px;
+        min-height: 100px;
+    }
+
+    .seleccionado-dia label {
+        min-width: 65px;
+        min-height: 65px;
+        font-size: 16px;
+    }
+
+    .seleccionado-dia section {
+        padding-left: 12px;
+    }
+
+    .seleccionado-dia h2 {
+        font-size: 19px;
+    }
+
+    .seleccionado-dia p {
+        font-size: 13px;
+    }
+}

@@ -1,0 +1,117 @@
+/* CONTENEDOR PRINCIPAL */
+
+.Home-contenedor {
+    width: 100%;
+    min-height: 100vh;
+    box-sizing: border-box;
+    padding: 30px;
+
+    background: #0d1725;
+    color: #f4f7fc;
+
+    font-family: Arial, sans-serif;
+}
+
+/* TITULO */
+
+.Home-contenedor h1 {
+    margin-bottom: 30px;
+
+    color: white;
+    font-size: 30px;
+    font-weight: 700;
+}
+
+/* CONTENEDOR DE MESES */
+
+.Home-contenedor > section {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+
+    width: 100%;
+}
+
+/* BOTONES */
+
+.Home-contenedor button {
+    min-height: 150px;
+    padding: 20px;
+
+    background: linear-gradient(145deg, #1c304b, #14243a);
+    border: 1px solid #304764;
+    border-radius: 18px;
+
+    color: #dce9fa;
+    font-size: 23px;
+    font-weight: 700;
+
+    cursor: pointer;
+    transition: all 0.3s ease;
+
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+/* HOVER */
+
+.Home-contenedor button:hover {
+    background: linear-gradient(145deg, #20528c, #153d70);
+    border-color: #2995ff;
+
+    color: #ffffff;
+
+    transform: translateY(-4px);
+    box-shadow: 0 8px 20px rgba(41, 149, 255, 0.15);
+}
+
+/* MES SELECCIONADO */
+
+.Home-contenedor button:focus {
+    background: linear-gradient(145deg, #20528c, #153d70);
+    border: 2px solid #2995ff;
+    color: white;
+
+    outline: none;
+}
+
+/* TABLET */
+
+@media (max-width: 900px) {
+
+    .Home-contenedor > section {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 15px;
+    }
+
+    .Home-contenedor button {
+        min-height: 130px;
+        font-size: 20px;
+    }
+}
+
+/* SMARTPHONE */
+
+@media (max-width: 600px) {
+
+    .Home-contenedor {
+        padding: 20px 15px;
+    }
+
+    .Home-contenedor h1 {
+        font-size: 24px;
+        margin-bottom: 22px;
+    }
+
+    .Home-contenedor > section {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 12px;
+    }
+
+    .Home-contenedor button {
+        min-height: 110px;
+        padding: 12px;
+
+        font-size: 17px;
+        border-radius: 14px;
+    }
+}
